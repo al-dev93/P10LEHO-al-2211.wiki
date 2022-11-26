@@ -1,5 +1,5 @@
 # User stories de la page "Tabeau de bord"
 
-1. En tant qu'utilisateur, je veux accéder à mon tableau de bord pour voir ma to-do list.
-1. En tant qu'utilisateur, je veux ma liste des prochains évènements.
-1. En tant qu'utilisateur, je veux voir mon compteur de messages non lus.
+1. En tant que calendrier utilisateur, j'extrais la to-do list pour l'afficher dans le tableau de bord de l'utilisateur connecté.
+1. En tant que gestion de tâches utilisateur, j'extrais la liste des prochains événements pour l'afficher dans le tableau de bord de l'utilisateur connecté.
+1. En tant que tchat utilisateur, je compte les messages non lus pour afficher le total dans le tableau de bord de l'utilisateur connecté.
