@@ -19,13 +19,13 @@
 
 ## 2. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
 
-> ### Scénario 8:
+> ### Scénario 8: se connecter
 > Etant donné que je suis sur la page de connexion, lorsque je rentre mon email et mon mot de passe et que je clique sur le bouton "Se connecter", alors une vérification m'informe si mes données de connexion sont correctes.
->> ### Scénario 9:
+>> ### Scénario 9: email est incorrect
 >> Etant donné que mon email n'est pas valide lorsque je clique sur le bouton "Se connecter", alors je reste sur la page de connexion, mon mot de passe est conservé, et un message m'informe que dois rentrer un email valide avant de cliquer sur le bouton "Se connecter".
->> ### Scénario 10:
+>> ### Scénario 10: mot de passe n'est incorrect
 >> Etant donné que mon mot de passe n'est pas valide lorsque je clique sur le bouton "Se connecter", alors je reste sur la page de connexion, mon email est conservé, et un message m'informe que je dois rentrer un mot de passe valide avant de cliquer sur le bouton "Se connecter".
->> ### Scénario 11:
+>> ### Scénario 11: email et mot de passe sont incorrect
 >> Etant donné que ni mon mot de passe, ni mon email ne sont valides lorsque je clique sur le bouton "Se connecter", alors je reste sur la page de connexion et un message m'informe que je dois rentrer un email et un mot de passe valides avant de cliquer sur le bouton "Se connecter".
 >> ### Scénario 12:
 >> Etant donné que mon email et mon mot de passe sont valides lorsque je clique sur le bouton "Se connecter", alors je suis redirigé sur mon tableau de bord de mon compte Learn@Home.
