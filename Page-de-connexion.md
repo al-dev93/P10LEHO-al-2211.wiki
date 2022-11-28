@@ -22,13 +22,13 @@
 > ### Scénario 8:
 > Etant donné que je suis sur la page de connexion, lorsque je rentre mon email et mon mot de passe et que je clique sur le bouton "Se connecter", alors une vérification m'informe si mes données de connexion sont correctes.
 >> ### Scénario 9:
->> Etant donné que mon email n'est pas valide lorsque je clique sur le bouton "Se connecter", mon mot de passe est conservé et un message m'informe que dois rentrer un email valide , alors je reste sur la page de connexion dans le champs incorrect et je dois à nouveau rentrer mon email avant de cliquer sur le bouton "Se connecter".
+>> Etant donné que mon email n'est pas valide lorsque je clique sur le bouton "Se connecter", alors je reste sur la page de connexion, mon mot de passe est conservé, et un message m'informe que dois rentrer un email valide avant de cliquer sur le bouton "Se connecter".
 >> ### Scénario 10:
->> Etant donné que mon mot de passe n'est pas valide, mon email est conservé et un message m'informe que je dois rentrer un mot de passe valide, alors je reste sur la page de connexion dans le champs incorrect et je dois à nouveau rentrer mon mot de passe avant de cliquer sur le bouton "Se connecter".
+>> Etant donné que mon mot de passe n'est pas valide lorsque je clique sur le bouton "Se connecter", alors je reste sur la page de connexion, mon email est conservé, et un message m'informe que je dois rentrer un mot de passe valide avant de cliquer sur le bouton "Se connecter".
 >> ### Scénario 11:
->> Etant donné que ni mon mot de passe, ni mon email ne sont valides, un message m'informe que je dois rentrer un email et un mot de passe valides, alors je reste sur la page de connexion dans le champs email et je dois à nouveau rentrer mon email et mon mot de passe avant de cliquer à nouveau sur le bouton "Se connecter".
+>> Etant donné que ni mon mot de passe, ni mon email ne sont valides lorsque je clique sur le bouton "Se connecter", alors je reste sur la page de connexion et un message m'informe que je dois rentrer un email et un mot de passe valides avant de cliquer sur le bouton "Se connecter".
 >> ### Scénario 12:
->> Etant donné que mon email et mon mot de passe sont valides, je suis connecté à mon compte Learn@Homme, alors la page de mon tableau de bord s'affiche.
+>> Etant donné que mon email et mon mot de passe sont valides lorsque je clique sur le bouton "Se connecter", alors je suis redirigé sur mon tableau de bord de mon compte Learn@Home.
 
 ## 3. En tant qu'utilisateur, je clique sur le lien "Récupérer mon mot de passe pour récupérer mon mot de passe oublié
 
