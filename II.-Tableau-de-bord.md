@@ -22,5 +22,5 @@
 ## 4. En tant qu'utilisateur connecté, je veux voir le nombre de message non lus sur mon tableau de bord.
 > ### Scénario 7: pas de message non lu.
 > Etant donné que je suis sur mon tableau de bord, lorsque il n'y a pas de message non lu dans mon chat, alors je veux le message "0 message non lu".
-> ### Scénario 6: des messages sont non lus
+> ### Scénario 8: des messages sont non lus
 > Etant donné que je suis sur mon tableau de bord, lorsque des messages sont non lus, alors je veux voir un message indiquant le nombre de messages non lus.
