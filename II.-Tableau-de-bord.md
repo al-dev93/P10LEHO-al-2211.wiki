@@ -13,11 +13,11 @@
 > ### Scénario 4: des taches sont en cours ou à réaliser.
 > Etant donné que je suis sur mon tableau de bord, lorsque des taches sont en cours ou à réaliser dans ma gestion de taches, alors je veux en voir un récapitulatif.
 
-## 3. En tant qu'utilisateur connecté, je veux voir la liste de mes prochains événements sur mon tableau de bord.
-> ### Scénario 5: pas de d'événement à venir.
-> Etant donné que je suis sur mon tableau de bord, lorsqu'il n'y a pas d'événement à venir dans mon calendrier, alors je veux en voir le message "Aucune événement à venir".
-> ### Scénario 6: des événement à venir sont dans mon calendrier
-> Etant donné que je suis sur mon tableau de bord, lorsque des événements à venir sont dans mon calendrier, alors je veux en voir la liste.
+## 3. En tant qu'utilisateur connecté, je veux voir la liste de mes prochains événements et rendez-vous sur mon tableau de bord.
+> ### Scénario 5: pas de d'événement ou rendez-vous à venir.
+> Etant donné que je suis sur mon tableau de bord, lorsqu'il n'y a pas d'événement ou de rendez-vous à venir dans mon calendrier, alors je veux voir le message "Aucun événement ou rendez-vous à venir".
+> ### Scénario 6: des événements ou rendez-vous sont à venir.
+> Etant donné que je suis sur mon tableau de bord, lorsque des événements ou des rendez-vous sont à venir dans mon calendrier, alors je veux en voir la liste.
 
 ## 4. En tant qu'utilisateur connecté, je veux voir le nombre de message non lus sur mon tableau de bord.
 > ### Scénario 7: pas de message non lu.
