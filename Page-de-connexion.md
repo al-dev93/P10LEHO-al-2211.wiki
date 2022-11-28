@@ -27,3 +27,8 @@
 >> Etant donné que ni mon mot de passe, ni mon email ne sont valides, un message m'informe que je dois rentrer un email et un mot de passe valides, alors je reste sur la page de connexion dans le champs email et je dois à nouveau rentrer mon email et mon mot de passe avant de cliquer à nouveau sur le bouton "Se connecter".
 >> ### Scénario 11:
 >> Etant donné que mon email et mon mot de passe sont valides, je suis connecté à mon compte Learn@Homme, alors la page de mon tableau de bord s'affiche.
+
+## 1. En tant qu'utilisateur, je clique sur le lien "Récupérer mon mot de passe pour récupérer mon mot de passe oublié
+
+> ### Scénario 12:
+> Etant donné que je suis un utilisateur ayant oublié mon mot de passe, je clique sur le lien "Récupérer mon mot de passe", alors 
