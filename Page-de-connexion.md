@@ -1,4 +1,4 @@
-# User stories de la page "Connexion"
+# User stories et critères d'acceptation de la page "Connexion"
 1. En tant que nouvel utilisateur, je crée un compte pour accéder à la plateforme Learn@Home.
 
    > #### Scénario 1:
