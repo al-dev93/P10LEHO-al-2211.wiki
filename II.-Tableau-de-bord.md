@@ -8,11 +8,19 @@
 > Etant donné que je suis un utilisateur connecté lorsque je clique sur l'option de menu "Tableau de bord", alors je je suis redirigé vers mon tableau de bord.
 
 ## 2. En tant qu'utilisateur connecté, je veux voir un récapitulatif de mes tâches sur mon tableau de bord.
-
-> Etant donné que je suis sur mon tableau de bord, lorsque des taches en cours ou à réalise sont entrées dans ma gestion de taches, alors je veux voir un récapitulatif.
+> ### Scénario 3: pas de tâches en cours ou à réaliser.
+> Etant donné que je suis sur mon tableau de bord, lorsqu'il n'y a pas de taches en cours ou à réaliser dans ma gestion de taches, alors je veux en voir le message "Aucune tâche à réaliser".
+> ### Scénario 4: des taches sont en cours ou à réaliser.
+> Etant donné que je suis sur mon tableau de bord, lorsque des taches sont en cours ou à réaliser dans ma gestion de taches, alors je veux en voir un récapitulatif.
 
 ## 3. En tant qu'utilisateur connecté, je veux voir la liste de mes prochains événements sur mon tableau de bord.
+> ### Scénario 5: pas de d'événement à venir.
+> Etant donné que je suis sur mon tableau de bord, lorsqu'il n'y a pas d'événement à venir dans mon calendrier, alors je veux en voir le message "Aucune événement à venir".
+> ### Scénario 6: des événement à venir sont dans mon calendrier
+> Etant donné que je suis sur mon tableau de bord, lorsque des événements à venir sont dans mon calendrier, alors je veux en voir la liste.
 
 ## 4. En tant qu'utilisateur connecté, je veux voir le nombre de message non lus sur mon tableau de bord.
-
-
+> ### Scénario 7: pas de message non lu.
+> Etant donné que je suis sur mon tableau de bord, lorsque il n'y a pas de message non lu dans mon chat, alors je veux le message "0 message non lu".
+> ### Scénario 6: des messages sont non lus
+> Etant donné que je suis sur mon tableau de bord, lorsque des messages sont non lus, alors je veux voir un message indiquant le nombre de messages non lus.
