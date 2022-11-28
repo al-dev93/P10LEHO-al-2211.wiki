@@ -11,11 +11,11 @@
 >>> ### Scénario 4: identifiant créé, je rentre mon mot de passe
 >>> Etant donné que mon email n'existe pas lorsque je valide mon identifiant, alors je suis invité à rentrer mon mot de passe conformément au format indiqué.
 >> ### Scénario 5: validation de mon mot de passe
->> Etant donné que sur la page création de compte je suis invité à renseigner mon mot de passe lorsque je le rentre et que je le valide, alors une vérification m'informe si celui-ci est conforme au format attendu.  
->>> ### Scénario 6: création de mon compte Learn@Home
+>> Etant donné que sur la page création de compte je suis invité à renseigner mon mot de passe lorsque je le rentre et que je le valide, alors une vérification m'informe si celui-ci est conforme au format attendu.
+>>> ### Scénario 6: le mot de passe n'est pas au format demandé
+>>> Etant donné que mon mot de passe n'est pas conforme au format attendu lorsque je le valide, alors je reste sur la page de création de compte et un message m'informe que mon mot de passe n'est pas correct pour une nouvelle saisie.  
+>>> ### Scénario 7: création de mon compte Learn@Home
 >>> Etant donné que mon mot de passe est conforme au format attendu lorsque je le valide, alors je suis redirigé vers la page de connexion et un message m'informe que mon compte sur Learn@Home est créé.
->>> ### Scénario 7: le mot de passe n'est pas au format demandé
->>> Etant donné que mon mot de passe n'est pas conforme au format attendu lorsque je le valide, alors je reste sur la page de création de compte et un message m'informe que mon mot de passe n'est pas correct pour une nouvelle saisie.
 
 ## 2. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
 
