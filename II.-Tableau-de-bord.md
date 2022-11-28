@@ -9,7 +9,7 @@
 
 ## 2. En tant qu'utilisateur connecté, je veux voir un récapitulatif de mes tâches sur mon tableau de bord.
 
-> Etant donné que , lorsque je , alors .
+> Etant donné que je suis sur mon tableau de bord, lorsque des taches en cours ou à réalise sont entrées dans ma gestion de taches, alors je veux voir un récapitulatif.
 
 ## 3. En tant qu'utilisateur connecté, je veux voir la liste de mes prochains événements sur mon tableau de bord.
 
