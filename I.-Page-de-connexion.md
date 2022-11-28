@@ -1,13 +1,13 @@
 # User stories et critères d'acceptation de la page "Connexion"
 
 ## 1. En tant que nouvel utilisateur, je crée un compte pour accéder à la plateforme Learn@Home.
-
-    > ### Scénario 1: créer un compte
-    > Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "créer un compte", alors je suis redirigé vers la page de création de compte.
-    >> ### Scénario 2: validation de mon email
-    >> Etant donné que je suis sur la page de création de compte, lorsque je rentre et que je valide mon email pour créer mon identifiant, alors une vérification m'informe si celui-ci existe ou non.
-    >>> ### Scénario 3: mon email existe je ne peux pas créer un nouveau compte
-    >>> Etant donné que mon email existe déjà lorsque je valide mon identifiant, alors je suis redirigé vers la page de connexion et un message m'informe que mon email est enregistré et m'invite à me connecter ou à récupérer mon mot de passe si je l'ai oublié.
+    
+> ### Scénario 1: créer un compte
+> Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "créer un compte", alors je suis redirigé vers la page de création de compte.
+>> ### Scénario 2: validation de mon email
+>> Etant donné que je suis sur la page de création de compte, lorsque je rentre et que je valide mon email pour créer mon identifiant, alors une vérification m'informe si celui-ci existe ou non.
+>>> ### Scénario 3: mon email existe je ne peux pas créer un nouveau compte
+>>> Etant donné que mon email existe déjà lorsque je valide mon identifiant, alors je suis redirigé vers la page de connexion et un message m'informe que mon email est enregistré et m'invite à me connecter ou à récupérer mon mot de passe si je l'ai oublié.
 >>> ### Scénario 4: identifiant créé, je rentre mon mot de passe
 >>> Etant donné que mon email n'existe pas lorsque je valide mon identifiant, alors je suis invité à rentrer mon mot de passe conformément au format indiqué.
 >> ### Scénario 5: validation de mon mot de passe
@@ -18,7 +18,7 @@
 >>> Etant donné que mon mot de passe est conforme au format attendu lorsque je le valide, alors je suis redirigé vers la page de connexion et un message m'informe que mon compte sur Learn@Home est créé.
 
 ## 2. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
-
+    
 > ### Scénario 8: se connecter
 > Etant donné que je suis sur la page de connexion, lorsque je rentre mon email et mon mot de passe et que je clique sur le bouton "Se connecter", alors une vérification m'informe si mes données de connexion sont correctes.
 >> ### Scénario 9: email est incorrect
@@ -31,7 +31,7 @@
 >> Etant donné que mon email et mon mot de passe sont valides lorsque je clique sur le bouton "Se connecter", alors je suis redirigé sur mon tableau de bord de mon compte Learn@Home.
 
 ## 3. En tant qu'utilisateur, je clique sur le lien "Mot de passe oublié" pour réinitialisé mon mot de passe oublié.
-
+    
 > ### Scénario 13:
 > Etant donné que je suis sur la page de connexion, lorsque je clique sur "Mot de passe oublié", alors je suis redirigé vers la page la page "Réinitialisation du mot de passe".
 > ### Scénario 14:
