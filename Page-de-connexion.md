@@ -18,7 +18,7 @@
 ## 2. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
 
 > ### Scénario 7:
-> Etant donné que je suis un utilisateur enregistré, je rentre mon email et mon mot de passe et je clique sur le bouton "Se connecter", alors mes identifiants sont vérifiés pour s'assurer qu'ils sont correctement saisis.
+> Etant donné que je suis sur la page de connexion, je rentre mon email et mon mot de passe et je clique sur le bouton "Se connecter", alors mes identifiants sont vérifiés pour s'assurer qu'ils sont correctement saisis.
 >> ### Scénario 8:
 >> Etant donné que mon email n'est pas valide, mon mot de passe est conservé et un message m'informe que dois rentrer un email valide , alors je reste sur la page de connexion dans le champs incorrect et je dois à nouveau rentrer mon email avant de cliquer sur le bouton "Se connecter".
 >> ### Scénario 9:
