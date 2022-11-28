@@ -1,7 +1,6 @@
 # User stories et critères d'acceptation de la page "Connexion"
 
 ## 1. En tant que nouvel utilisateur, je crée un compte pour accéder à la plateforme Learn@Home.
-    
 > ### Scénario 1: créer un compte
 > Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "créer un compte", alors je suis redirigé vers la page de création de compte.
 >> ### Scénario 2: validation de mon email
@@ -17,7 +16,7 @@
 >>> ### Scénario 7: création de mon compte Learn@Home
 >>> Etant donné que mon mot de passe est conforme au format attendu lorsque je le valide, alors je suis redirigé vers la page de connexion et un message m'informe que mon compte sur Learn@Home est créé.
 
-## 2. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
+## 1. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
     
 > ### Scénario 8: se connecter
 > Etant donné que je suis sur la page de connexion, lorsque je rentre mon email et mon mot de passe et que je clique sur le bouton "Se connecter", alors une vérification m'informe si mes données de connexion sont correctes.
