@@ -24,5 +24,5 @@
 >> Etant donné que mon mot de passe n'est pas valide, mon email est conservé et un message m'informe que je dois rentrer un mot de passe valide, alors je reste sur la page de connexion dans le champs incorrect et je dois à nouveau rentrer mon mot de passe avant de cliquer sur le bouton "Se connecter".
 >> ### Scénario 10:
 >> Etant donné que ni mon mot de passe, ni mon email ne sont valides, un message m'informe que je dois rentrer un email et un mot de passe valides, alors je reste sur la page de connexion dans le champs email et je dois à nouveau rentrer mon email et mon mot de passe avant de cliquer à nouveau sur le bouton "Se connecter".
-   >> #### Scénario 11:
-   >> Etant donné que mon email et mon mot de passe sont valides, je suis connecté à mon compte Learn@Homme, alors la page de mon tableau de bord s'affiche.
+>> ### Scénario 11:
+>> Etant donné que mon email et mon mot de passe sont valides, je suis connecté à mon compte Learn@Homme, alors la page de mon tableau de bord s'affiche.
