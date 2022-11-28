@@ -33,4 +33,10 @@
 ## 3. En tant qu'utilisateur, je clique sur le lien "Récupérer mon mot de passe pour récupérer mon mot de passe oublié
 
 > ### Scénario 13:
-> Etant donné que je suis un utilisateur ayant oublié mon mot de passe, je clique sur le lien "Récupérer mon mot de passe", alors 
+> Etant donné que je suis sur la page de connexion, lorsque je clique sur "Mot de passe oublié", alors je suis redirigé vers la page la page "Réinitialisation de mon mot de passe".
+> ### Scénario 14:
+> Etant donné que je suis sur la page "Réinitialisation mon mot de passe", lorsque je rentre et que je valide mon identifiant, alors une vérification m'informe si mon email existe ou non.
+>> ### Scénario 15:
+>> Etant donné que mon email n'existe pas lorsque je valide mon identifiant, alors je reste sur la page "Réinitialisation de mon mot de passe" et un message m'informe que je dois rentrer un email valide.
+>> ### Scénario 16:
+>> Etant donné que mon email existe lorsque je valide mon identifiant, alors je reçois par email mon nouveau mot de passe.
