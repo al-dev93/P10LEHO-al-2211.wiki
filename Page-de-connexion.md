@@ -14,7 +14,7 @@
 >> ### Scénario 6:
 >> Etant donné que mon identifiant existe déjà, un message m'informe que mon email est enregistré et je suis invité à me connecter ou à récupérer mon mot de passe, alors je suis redirigé vers la page de connexion.
 
-1. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
+## 1. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
 
    > #### Scénario 7:
    > Etant donné que je suis un utilisateur enregistré, je rentre mon email et mon mot de passe et je clique sur le bouton "Se connecter", alors mes identifiants sont vérifiés pour s'assurer qu'ils sont correctement saisis.
