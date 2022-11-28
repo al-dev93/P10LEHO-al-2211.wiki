@@ -1,5 +1,5 @@
 # User stories et critères d'acceptation de la page "Connexion"
-## 1. En tant que nouvel utilisateur, je crée un compte pour accéder à la plateforme Learn@Home.
+##  1. En tant que nouvel utilisateur, je crée un compte pour accéder à la plateforme Learn@Home.
 
 > ### Scénario 1:
 > Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "créer un compte", alors je suis suis dirigé vers la page de création de compte.
