@@ -3,7 +3,7 @@
 ## 1. En tant que nouvel utilisateur, je crée un compte pour accéder à la plateforme Learn@Home.
 
 > ### Scénario 1:
-> Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "créer un compte", alors je suis suis dirigé vers la page de création de compte.
+> Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "créer un compte", alors je suis redirigé vers la page de création de compte.
 > ### Scénario 2:
 > Etant donné que je suis sur la page de création de compte, lorsque je rentre et que je valide mon email pour créer mon identifiant, alors une vérification m'informe si celui-ci existe ou non.
 >> ### Scénario 3:
