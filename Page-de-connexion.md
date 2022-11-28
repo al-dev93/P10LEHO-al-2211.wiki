@@ -15,3 +15,14 @@
     >> Etant donné que mon identifiant existe déjà, un message m'informe que mon email est enregistré et je suis invité à me connecter ou à récupérer mon mot de passe, alors je suis redirigé vers la page de connexion.
 
 1. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
+
+   > #### Scénario 7:
+   > Etant donné que je suis un utilisateur enregistré, je rentre mon email et mon mot de passe et je clique sur le bouton "Se connecter", alors mes identifiants sont vérifiés pour s'assurer qu'ils sont correctement saisis.
+   >> #### Scénario 8:
+   >> Etant donné que mon email n'est pas valide, mon mot de passe est conservé et un message m'informe que dois rentrer un email valide , alors je reste sur la page de connexion dans le champs incorrect et je dois à nouveau rentrer mon email avant de cliquer sur le bouton "Se connecter".
+   >> #### Scénario 9:
+   >> Etant donné que mon mot de passe n'est pas valide, mon email est conservé et un message m'informe que je dois rentrer un mot de passe valide, alors je reste sur la page de connexion dans le champs incorrect et je dois à nouveau rentrer mon mot de passe avant de cliquer sur le bouton "Se connecter".
+   >> #### Scénario 10:
+   >> Etant donné que ni mon mot de passe, ni mon email ne sont valides, un message m'informe que je dois rentrer un email et un mot de passe valides, alors je reste sur la page de connexion dans le champs email et je dois à nouveau rentrer mon email et mon mot de passe avant de cliquer à nouveau sur le bouton "Se connecter".
+   >> #### Scénario 11:
+   >> Etant donné que mon email et mon mot de passe sont valides, je suis connecté à mon compte Learn@Homme, alors la page de mon tableau de bord s'affiche.
