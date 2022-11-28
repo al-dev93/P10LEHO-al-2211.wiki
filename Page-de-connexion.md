@@ -5,15 +5,17 @@
 > ### Scénario 1:
 > Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "créer un compte", alors je suis suis dirigé vers la page de création de compte.
 > ### Scénario 2:
-> Etant donné que je suis sur la page de création de compte, lorsque je rentre et que je valide mon email comme identifiant, alors une vérification m'informe si celui-ci existe ou non.
+> Etant donné que je suis sur la page de création de compte, lorsque je rentre et que je valide mon email pour créer mon identifiant, alors une vérification m'informe si celui-ci existe ou non.
 >> ### Scénario 3:
->> Etant donné que mon identifiant n'existe pas, je dois rentrer mon mot de passe, alors une vérification m'informe si celui-ci n'est pas conforme au format attendu.
->>> ### Scénario 4:
->>> Etant donné que mon mot de passe est conforme au format attendu, un message m'informe que mon compte sur Learn@Home est créé, alors je suis redirigé vers la page de connexion où je peux me connecter.
->>> ### Scénario 5:
->>> Etant donné que mon mot de passe n'est pas conforme au format attendu, un message m'informe que mon mot de passe n'est pas correct, alors je reste reste sur la page de création de compte pour rentrer un nouveau mot de passe valide.
+>> Etant donné que mon email existe déjà lorsque je valide mon identifiant, alors je suis redirigé vers la page de connexion et un message m'informe que mon email est enregistré et m'invite à me connecter ou à récupérer mon mot de passe si je l'ai oublié.
+>> ### Scénario 4:
+>> Etant donné que mon email n'existe pas lorsque je valide mon identifiant, alors je suis invité à rentrer mon mot de passe conformément au format indiqué.
+> ### Scénario 5:
+> Etant donné que suis invité à renseigner mon mot de passe lorsque je le rentre et que je le valide, alors une vérification m'informe si celui-ci est conforme au format attendu.  
 >> ### Scénario 6:
->> Etant donné que mon identifiant existe déjà, un message m'informe que mon email est enregistré et je suis invité à me connecter ou à récupérer mon mot de passe, alors je suis redirigé vers la page de connexion.
+>> Etant donné que mon mot de passe est conforme au format attendu lorsque je le valide, alors je suis redirigé vers la page de connexion et un message m'informe que mon compte sur Learn@Home est créé.
+>> ### Scénario 7:
+>> Etant donné que mon mot de passe n'est pas conforme au format attendu lorsque je le valide, alors je reste reste sur la page de création de compte et un message m'informe que mon mot de passe n'est pas correct.
 
 ## 2. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
 
