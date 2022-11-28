@@ -13,3 +13,5 @@
     >>> Etant donné que mon mot de passe n'est pas conforme au format attendu, un message m'informe que mon mot de passe n'est pas correct, alors je reste reste sur la page de création de compte pour rentrer un nouveau mot de passe valide.
     >> #### Scénario 6:
     >> Etant donné que mon identifiant existe déjà, un message m'informe que mon email est enregistré et je suis invité à me connecter ou à récupérer mon mot de passe, alors je suis redirigé vers la page de connexion.
+
+1. En tant qu'utilisateur, je rentre mon email et mon mot de passe pour me connecter.
