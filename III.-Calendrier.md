@@ -5,7 +5,7 @@
 > ### Scénario 1: aller sur le calendrier
 > Etant donné que je suis connecté, lorsque je clique sur l'option de menu "Calendrier", alors je suis redirigé vers mon calendrier.
 
-> ## Scénario 2: 
+> ### Scénario 2: 
 > Etant donné que je suis sur le calendrier, lorsque je clique sur la flèche droite du mois, alors je fais défiler les mois du calendrier dans le sens chronologique.
 
 
