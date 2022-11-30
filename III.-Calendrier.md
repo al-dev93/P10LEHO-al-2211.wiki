@@ -8,8 +8,8 @@
 > ### Scénario 2: 
 > Etant donné que je suis sur le calendrier, lorsque je clique sur la flèche droite du mois, alors je fais défiler les mois du calendrier dans le sens chronologique.
 
-
-## 3. En tant qu'utilisateur sur la page calendrier, je clique sur un jour du mois pour ajouter un événement ou un rendez-vous.
+> ### Scénario 3:
+> Etant donné que je suis sur le calendrier, lorsque je clique sur un jour du mois,  pour ajouter un événement ou un rendez-vous.
 
 
 ## 4. En tant qu'utilisateur sur la page calendrier, je clique sur un événement ou un rendez-vous pour modifier son contenu.
