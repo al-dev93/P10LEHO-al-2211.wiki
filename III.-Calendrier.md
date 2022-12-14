@@ -11,4 +11,4 @@
 > ### Scénario ajouter un rendez-vous ou un évènement
 > Etant donné que je suis sur le calendrier, lorsque je clique sur "Ajouter au calendrier" alors je crée un nouveau rendez-vous ou un nouvel événement qui apparait dans mon calendrier.
 > ### Scénario modifier ou supprimer un rendez-vous ou un événement
-> Etant donné que je suis sur le calendrier, lorsque je clique sur un rendez-vous ou un événement enregistré alors je le modifie ou je le supprime.
+> Etant donné que je suis sur le calendrier, lorsque je clique sur un rendez-vous ou un événement enregistré alors je peux le modifier ou le supprimer.
