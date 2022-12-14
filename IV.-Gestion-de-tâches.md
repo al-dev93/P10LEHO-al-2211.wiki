@@ -7,7 +7,7 @@
 > ### Scénario ajouter une nouvelle tâche
 > Etant donné que je suis sur la gestion de tâche, lorsque je clique sur "Ajouter une tâche", alors je crée une nouvelle tâche qui apparait dans les tâches "À faire".
 > ### Scénario changer l'état de réalisation d'une tâche
-> Etant donné que je suis sur la gestion de tâche, lorsque je glisse et que je dépose une tâche enregistrée dans l'une des colonnes "À faire", "En cours" ou "Achevée", alors la tâche change d'état de réalisation.
+> Etant donné que je suis sur la gestion de tâche, lorsque l'avancement d'une tâche change, alors je peux changer son état de réalisation en "À faire", "En cours" ou "Achevée".
 
 ## 2. En tant que bénévole connecté, je peux assigner une tâche à un élève et afficher son état d'avancement pour suivre la progression de l'enfant.
 > ### Scénario ajouter une nouvelle tâche à un élève
