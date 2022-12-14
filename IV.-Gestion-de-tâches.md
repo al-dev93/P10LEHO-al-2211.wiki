@@ -13,4 +13,4 @@
 > ### Scénario ajouter une nouvelle tâche à un élève
 > Etant donné que je suis un bénévole sur la gestion de tâche, lorsque je clique sur "Ajouter une tâche", alors je peux créer une nouvelle tâche pour un élève qui apparait dans ses tâches "À faire".
 > ### Scénario filtrer les tâches 
-> Etant donné que je suis sur la gestion de tâche, lorsque je clique sur "Ajouter une tâche", alors je crée une nouvelle tâche qui apparait dans les tâches "À faire".
+> Etant donné que je suis un bénévole sur la gestion de tâche, lorsque je clique sur "Ajouter une tâche", alors je crée une nouvelle tâche qui apparait dans les tâches "À faire".
