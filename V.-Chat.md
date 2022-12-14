@@ -1,1 +1,1 @@
-# User stories et critères d'acceptation de la page "Tchat"
+# User stories et critères d'acceptation de la page "Chat"
