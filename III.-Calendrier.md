@@ -5,9 +5,9 @@
 > ### Scénario afficher mon calendrier
 > Etant donné que je suis connecté, lorsque je clique sur l'option de menu "Calendrier", alors je suis redirigé vers mon calendrier.
 > ### Scénario affichage mensuel 
-> Etant donné que je suis sur le calendrier, lorsque je clique sur mois, alors le calendrier affiche un mois et un bouton de navigation me permet d'afficher le mois précédent ou suivant.
+> Etant donné que je suis sur le calendrier, lorsque je clique sur "mois", alors le calendrier affiche un mois et un bouton de navigation me permet d'afficher le mois précédent ou suivant.
 > ### Scénario affichage hebdomadaire 
-> Etant donné que je suis sur le calendrier, lorsque je clique sur semaine, alors le calendrier affiche une semaine et un bouton de navigation me permet d'afficher la semaine précédente ou suivante.
+> Etant donné que je suis sur le calendrier, lorsque je clique sur "semaine", alors le calendrier affiche une semaine et un bouton de navigation me permet d'afficher la semaine précédente ou suivante.
 > ### Scénario ajouter un rendez-vous ou un évènement
 > Etant donné que je suis sur le calendrier, lorsque je clique sur "Ajouter au calendrier" alors je peux créer un nouveau rendez-vous ou un nouvel événement.
 > ### Scénario modifier ou supprimer un rendez-vous ou un événement
