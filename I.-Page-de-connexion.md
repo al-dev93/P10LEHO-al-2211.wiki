@@ -3,9 +3,9 @@
 ## 1. En tant que nouvel utilisateur, je crée un compte pour accéder à la plateforme Learn@Home.
 
 > ### Scénario création d'un compte:
-> Etant donné que je suis sur la page de connexion, lorsque je clique sur le lien "CRÉER UN COMPTE", alors je suis redirigé vers la page de création de compte où je rentre les informations demandées.
+> Etant donné que je suis sur la page de connexion, lorsque je clique sur "CRÉER UN COMPTE", alors je suis redirigé vers la page de création de compte où je rentre les informations demandées.
 
-## 2. En tant qu'utilisateur, je réinitialise mon mot de passe pour changer mon mot de passe oublié.
+## 2. En tant qu'utilisateur, je réinitialise mon mot de passe oublié pour pouvoir me connecter à nouveau.
 
 > ### Scénario réinitialisation du mot de passe:
 > Etant donné que je suis sur la page de connexion et que j'ai oublié mon mot de passe, lorsque je clique sur "RÉINITIALISER", alors je suis redirigé vers la page la page "Réinitialisation du mot de passe" où je rentre les informations demandées.
