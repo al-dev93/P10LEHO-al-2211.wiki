@@ -9,6 +9,6 @@
 > ### Scénario affichage hebdomadaire 
 > Etant donné que je suis sur le calendrier, lorsque je clique sur semaine, alors le calendrier affiche une semaine et un bouton de navigation me permet d'afficher la semaine précédente ou suivante.
 > ### Scénario ajouter un rendez-vous ou un évènement
-> Etant donné que je suis sur le calendrier, lorsque je clique sur "Ajouter au calendrier" alors je peux créer un nouveau rendez-vous ou un nouvel évènement.
-> ### Scénario modifier ou supprimer un rendez-vous ou un évènement
-> Etant donné que je suis sur le calendrier, lorsque je clique sur un rendez-vous ou un évènement enregistré alors je peux le modifier ou le supprimer.
+> Etant donné que je suis sur le calendrier, lorsque je clique sur "Ajouter au calendrier" alors je peux créer un nouveau rendez-vous ou un nouvel événement.
+> ### Scénario modifier ou supprimer un rendez-vous ou un événement
+> Etant donné que je suis sur le calendrier, lorsque je clique sur un rendez-vous ou un événement enregistré alors je peux le modifier ou le supprimer.
