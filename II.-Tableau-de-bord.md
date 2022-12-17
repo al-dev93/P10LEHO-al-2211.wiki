@@ -1,6 +1,6 @@
 # User stories de la page "Tableau de bord"
 
-## 1. En tant qu'utilisateur connecté, j'accède à mon tableau de bord pour voir mes informations récentes et importantes.
+## 4. En tant qu'utilisateur connecté, j'accède à mon tableau de bord pour voir mes informations récentes et importantes.
 
 > ### Scénario 1: afficher mon tableau de bord au cours de la navigation 
 > Etant donné que je suis un utilisateur connecté lorsque je clique sur l'option de menu "Board", alors je suis redirigé vers mon tableau de bord.
