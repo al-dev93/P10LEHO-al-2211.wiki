@@ -1,6 +1,6 @@
 # User stories et critères d'acceptation de la page "Calendrier"
 
-## 1. En tant qu'utilisateur connecté, j'accède à mon calendrier pour voir et gérer mes événements et rendez-vous.
+## 5. En tant qu'utilisateur connecté, j'accède à mon calendrier pour voir et gérer mes événements et rendez-vous.
 
 > ### Scénario 1: afficher mon calendrier
 > Etant donné que je suis connecté, lorsque je clique sur l'option de menu "Calendrier", alors je suis redirigé vers mon calendrier.
